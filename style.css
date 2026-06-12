@@ -1,0 +1,448 @@
+
+    /* ==========================
+   1. RESET
+========================== */
+
+*{
+    margin:0px auto;
+    padding:0;
+    box-sizing:border-box;
+    font-family:Arial, Helvetica, sans-serif;
+}
+
+/* ==========================
+   2. GLOBAL
+========================== */
+
+body{
+    background:#ffff;
+    overflow-x:hidden;
+}
+
+/* ==========================
+   3. UTILITIES
+========================== */
+
+.blue{
+    color:#18b6eb;
+}
+
+/* ==========================
+   4. TOP BANNER
+========================== */
+
+.anchor{
+    display:block;
+    width:100%;
+    background:#18b6eb;
+    color:black;
+    text-decoration:none;
+    text-align:center;
+    padding:16px;
+    font-size:18px;
+    font-weight:600;
+    border:1px solid #18b6eb;
+    border-radius:30px;
+}
+
+/* ==========================
+   5. NAVBAR
+========================== */
+
+.navbar{
+    width:96%;
+    margin:15px auto;
+    padding:20px 35px;
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+    background:white;
+    border:1px solid #ddd;
+    border-radius:35px;
+}
+
+.nav-left{
+    display:flex;
+    align-items:center;
+    gap:30px;
+}
+
+.logo{
+    font-size:24px;
+    font-weight:bold;
+    line-height:0.8;
+    margin-right:20px;
+}
+
+.nav-left a{
+    text-decoration:none;
+    color:#222;
+    font-size:18px;
+    font-weight:500;
+}
+
+.enterprise{
+    background:#dff7ff;
+    padding:10px 16px;
+    border-radius:12px;
+}
+
+.nav-right{
+    display:flex;
+    align-items:center;
+    gap:25px;
+}
+
+.lang{
+    font-size:18px;
+    font-weight:600;
+}
+
+.login{
+    background:black;
+    color:white;
+    border:none;
+    padding:12px 22px;
+    border-radius:16px;
+    font-size:20px;
+    font-weight:bold;
+    cursor:pointer;
+}
+
+/* ==========================
+   6. HERO SECTION
+========================== */
+
+.hero{
+    width:95%;
+    margin:auto;
+    min-height:85vh;
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+}
+
+.hero-left{
+    width:50%;
+}
+
+.hero-left h1{
+    font-size:50px;
+    font-weight:800;
+    line-height:0.95;
+    color:#2b2b2b;
+}
+
+.hero-left p{
+    margin-top:35px;
+    max-width:700px;
+    font-size:20px;
+    line-height:1.6;
+    color:#555;
+}
+
+.hero-right{
+    width:50%;
+    display:flex;
+    justify-content:center;
+}
+
+.hero-video{
+    width:100%;
+    max-width:700px;
+    border-radius:30px;
+    object-fit:cover;
+}
+
+/* ==========================
+   7. BUTTONS
+========================== */
+
+.buttons{
+    margin-top:40px;
+    display:flex;
+    gap:20px;
+}
+
+.google-btn
+{
+    background:white;
+    border:1px solid #ddd;
+    padding:18px 35px;
+    border-radius:14px;
+    font-size:20px;
+    cursor:pointer;
+}
+.google-btn{
+   transition:all 0.3s ease;
+}
+.start-btn{
+    transition:all 0.3s ease;
+}
+
+.google-btn:hover{
+    background:#9fa0a0;
+    color:white;
+    transform:translateY(-4px);
+}
+
+.start-btn:hover{
+    background:#9fa0a0;
+    transform:translateY(-4px);
+}
+
+.start-btn{
+    background:#18b6eb;
+    border:none;
+    padding:18px 35px;
+    border-radius:14px;
+    font-size:20px;
+    font-weight:bold;
+    cursor:pointer;
+}
+
+/* ==========================
+   8. STATS SECTION
+========================== */
+
+.stats-section{
+    width:95%;
+    margin:50px auto;
+    background:#ececec;
+    border-radius:40px;
+    padding:70px 60px;
+}
+
+.stats-container{
+    display:flex;
+    gap:25px;
+    justify-content:center;
+    flex-wrap:wrap;
+}
+
+.stat-card{
+    flex:1;
+    min-width:300px;
+    background:#111;
+    color:white;
+    text-align:center;
+    padding:35px 20px;
+    border-radius:28px;
+}
+
+.stat-card h2{
+    font-size:40px;
+    font-weight:800;
+    margin-bottom:10px;
+}
+
+.stat-card p{
+    font-size:24px;
+}
+
+/* ==========================
+   9. BRANDS
+========================== */
+
+.brands{
+    margin-top:50px;
+    width:100%;
+    overflow:hidden;
+    position:relative;
+}
+
+.brands-track{
+    display:flex;
+    align-items:center;
+    gap:80px;
+    width:max-content;
+    animation:scrollBrands 20s linear infinite;
+}
+
+.brand{
+    font-size:20px;
+    font-weight:bold;
+    color:#444;
+    white-space:nowrap;
+}
+
+.brands-track:hover{
+    animation-play-state:paused;
+}
+
+/* ==========================
+   10. TRUSTED LINE
+========================== */
+
+.trusted-line{
+    margin-top:40px;
+    display:flex;
+    align-items:center;
+    gap:20px;
+}
+
+.trusted-line p{
+    font-size:22px;
+    color:#555;
+    white-space:nowrap;
+}
+
+.line{
+    flex:1;
+    height:1px;
+    background:#ccc;
+}
+
+/* ==========================
+   11. FEATURES
+========================== */
+
+.features{
+    width:95%;
+    margin:60px auto;
+    display:grid;
+    grid-template-columns:repeat(2,1fr);
+    gap:25px;
+}
+
+.feature-card{
+    background:#f8f8f8;
+    border-radius:35px;
+    overflow:hidden;
+
+    height:650px;
+
+    display:flex;
+    flex-direction:column;
+
+    transition:0.3s ease;
+}
+
+.feature-card:hover{
+    border:2px solid #18b6eb;
+    transform:translateY(-5px);
+}
+.feature-card img{
+    width:100%;
+    height:320px;
+    object-fit:contain;
+    display:block;
+}
+
+.feature-card video{
+    width:100%;
+    height:320px;
+    object-fit:contain;
+    display:block;
+}
+
+.feature-content{
+    padding:35px;
+    flex:1;
+}
+
+.feature-tag{
+    color:#18b6eb;
+    font-size:20px;
+    font-weight:700;
+}
+
+.feature-content h2{
+    margin-top:20px;
+    font-size:48px;
+    color:#111;
+}
+
+.feature-content p{
+    margin-top:20px;
+    font-size:22px;
+    line-height:1.6;
+    color:#555;
+}
+
+/* ==========================
+   12. ANIMATIONS
+========================== */
+
+@keyframes scrollBrands{
+
+    0%{
+        transform:translateX(0);
+    }
+    100%{
+        transform:translateX(-50%);
+    }
+
+}
+
+/* ==========================
+   13. RESPONSIVE
+========================== */
+
+@media(max-width:1200px){
+
+    .hero-left h1{
+        font-size:70px;
+    }
+
+    .stat-card h2{
+        font-size:42px;
+    }
+
+}
+
+@media(max-width:900px){
+
+    .nav-left a{
+        display:none;
+    }
+
+    .hero{
+        flex-direction:column;
+        text-align:center;
+        padding:50px 0;
+    }
+
+    .hero-left,
+    .hero-right{
+        width:100%;
+    }
+
+    .hero-left h1{
+        font-size:50px;
+    }
+
+    .buttons{
+        justify-content:center;
+        flex-wrap:wrap;
+    }
+
+    .stats-section{
+        padding:40px 20px;
+    }
+
+    .stat-card{
+        min-width:100%;
+    }
+
+    .features{
+        grid-template-columns:1fr;
+    }
+
+    .feature-content h2{
+        font-size:36px;
+    }
+
+    .feature-content p{
+        font-size:18px;
+    }
+
+    .trusted-line{
+        flex-direction:column;
+        align-items:flex-start;
+    }
+
+    .line{
+        width:100%;
+    }
+}
